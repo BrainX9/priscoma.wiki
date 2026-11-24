@@ -27,6 +27,7 @@ First look at the logs: Container Manager › Container › `contracts-manager-a
 | No emails at all | set up **Administration › Email settings** and use **Test**; without SMTP, emails only go to the log |
 | A reminder did not arrive | the recipient needs an email address and read access; the worker must run; archived contracts send no reminders |
 | Links in emails point to the wrong address | set **Address of the app** in Email settings |
+| No system emails after an update | the user must be in the group **Systemmail** and have an email address; the *What's new* email is only sent for versions with news, a few minutes after the start, and needs the worker |
 
 ## Documents
 

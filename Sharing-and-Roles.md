@@ -24,6 +24,7 @@ To share, open the object and choose **Sharing**: one role per user or group (no
 | **Alle** | every user is in it; sharing with it makes an object visible to everyone |
 | **Administratoren** | may manage users and groups |
 | **KI** | may use the [AI assistant](AI-Assistant) |
+| **Systemmail** | receives [system emails](Reminders-and-Email#system-emails); managed by administrators |
 
 ## Typical setups
 

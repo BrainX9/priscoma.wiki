@@ -23,4 +23,13 @@ After the date the reminder switches itself off and is shown as done. For the ne
 
 The **worker** sends reminders once a day, by default at 07:00 (changeable in Email settings). Missed days are not caught up. Reminders of archived contracts are not sent. **Administration › Reminders** (superusers) lists all reminders; **Administration › System** shows the last and next run.
 
+## System emails
+
+Since 0.11.0, members of the group **Systemmail** receive system emails:
+
+- **What's new** – after each update, the same summary as the *What's new* window. Versions with only bug fixes send nothing.
+- **New version available** – superusers in the group only, once per version, after the daily update check.
+
+Administrators decide who is in the group (Administration › Groups); users cannot join or leave it themselves. On the update to 0.11.0 all superusers and administrators were added; in a new installation, the first administrator. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#system-emails)
+
 Reference: [Reminders](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#reminders)

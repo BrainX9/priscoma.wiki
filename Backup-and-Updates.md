@@ -27,6 +27,6 @@ sudo docker compose up -d
 
 Migrations run automatically. The Compose file itself rarely changes; the release notes say when it does. Pinning or going back to a version: [Operations › Update](https://github.com/BrainX9/contracts-manager/blob/main/docs/operations.md#update).
 
-After an update, every user sees a short **What's new** window once. It can be read again under **What's new** in the user menu.
+After an update, every user sees a short **What's new** window once. It can be read again under **What's new** in the user menu. Members of the group **Systemmail** also get it by email, and superusers in that group get an email when a new version is available ([System emails](Reminders-and-Email#system-emails)).
 
 - [Releases and release notes](https://github.com/BrainX9/contracts-manager/releases)

@@ -31,4 +31,4 @@ This wiki explains how to **use** Contracts Manager and helps when something goe
 - [Operations](https://github.com/BrainX9/contracts-manager/blob/main/docs/operations.md)
 - [Development](https://github.com/BrainX9/contracts-manager/blob/main/docs/development.md)
 
-The wiki describes version **0.10.1**. Screenshots show invented demo data and may come from an older version.
+The wiki describes version **0.11.0**. Screenshots show invented demo data and may come from an older version.
