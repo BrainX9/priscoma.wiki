@@ -16,7 +16,8 @@ First look at the logs: Container Manager › Container › `contracts-manager-a
 
 | Problem | Solution |
 |---|---|
-| CSRF error behind the reverse proxy | add the header `X-Forwarded-Proto: $scheme` in the proxy, or set `CSRF_TRUSTED_ORIGINS` ([details](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology.md#6-reverse-proxy-with-https)) |
+| CSRF error behind the reverse proxy | set `USE_HTTPS: "True"`, add the header `X-Forwarded-Proto: $scheme` in the proxy, or set `CSRF_TRUSTED_ORIGINS`; with Nginx pass on the host with `proxy_set_header Host $http_host;` ([details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#reverse-proxy)) |
+| No connection or *502* through the reverse proxy | wrong target: in the same Docker network use `contracts-manager-app:8000`, from the host port `8010` ([details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#troubleshooting)) |
 | Login locked | 5 wrong passwords lock the user name for 15 minutes; lift it with `sudo docker compose exec app python manage.py axes_reset` |
 | Forgotten password | **Forgot password?** on the login page (needs email), or `sudo docker compose exec app python manage.py changepassword <user>` |
 

@@ -35,4 +35,4 @@ When a contract replaces another (new tariff, new insurer), link them in the con
 
 ![Contracts with live search, filters and totals](https://raw.githubusercontent.com/BrainX9/contracts-manager/main/docs/screenshots/contracts.png)
 
-The contract list searches while you type and filters by category, consumer, contract partner, payment method and status. The total below the list always matches the filter – for example, filter by the category *Insurance* to see what all insurance policies cost per month.
+The contract list searches while you type and filters by category, consumer, contract partner, payment method and status. Since 0.12.0 every filter except the status takes **several values**: tick for example the consumers *Me* and *Household* to see the contracts of both. Within one filter, contracts matching any ticked value are shown; different filters combine (consumer *and* contract partner). The total below the list always matches the filter – for example, filter by the category *Insurance* to see what all insurance policies cost per month.

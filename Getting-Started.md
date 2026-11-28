@@ -9,7 +9,7 @@ Contracts Manager runs as three Docker containers: the app, a PostgreSQL databas
 3. Start it – in **Container Manager › Project › Create**, or with `docker compose up -d`.
 4. Open `http://<your-nas>:8010`.
 
-No `.env` file and no `SECRET_KEY` are needed. Step by step, including HTTPS and daily backups: [Installation on a Synology NAS](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology.md) ([Deutsch](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology-de.md)).
+No `.env` file and no `SECRET_KEY` are needed. Step by step, including HTTPS and daily backups: [Installation on a Synology NAS](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology.md) ([Deutsch](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology-de.md)). Other reverse proxies (Nginx, Caddy, Traefik, Nginx Proxy Manager): [Reverse proxy](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#reverse-proxy).
 
 ## 2. Create the administrator
 
