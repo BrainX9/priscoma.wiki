@@ -27,6 +27,10 @@ Costs are stored as **cost entries**, each with an amount, a **valid from** date
 
 Cancelled contracts still count in the totals, because you usually pay until the end. **Archive** them once they have ended: archived contracts disappear from the overview, are hidden in the contract list by default, never count in totals and send no reminders. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#contract-status)
 
+## Term and notice period
+
+Since 0.13.0 a contract can also have a **notice period** (days, weeks or months) and an **automatic renewal** (e.g. 12 months). With start date and term, the contract page then shows **Current term until** and **Cancel by** – also after renewals. Example: start 1 July 2025, 24 months, 1 month notice → term until 30 June 2027, cancel by 30 May 2027. A [reminder](Reminders-and-Email) can email you before that date. The calculation goes back exactly by the notice period; check your contract for special rules and cancel early if in doubt. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#term-and-notice-period)
+
 ## Predecessor and successor
 
 When a contract replaces another (new tariff, new insurer), link them in the contract form under **Predecessor and successor**. Both contracts then show the link. Only contracts you can edit can be linked. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#predecessor-and-successor)

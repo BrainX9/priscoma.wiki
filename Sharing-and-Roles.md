@@ -16,6 +16,8 @@ Cost entries, documents and reminders follow their contract. Superusers may do e
 
 To share, open the object and choose **Sharing**: one role per user or group (no access, reader or editor). When you hand over ownership, you automatically stay an editor.
 
+**Several entries at once** (since 0.13.0): in the list of contracts, contract partners, categories, consumers or payment methods, tick the entries and click **Share selection**. Per user and group choose *Unchanged* (default), no access, reader or editor – only what you change is applied. You can also hand all of them over to a new owner. Entries you may not share are skipped. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#users-and-sharing)
+
 ## Default groups
 
 | Group | Meaning |
