@@ -1,6 +1,6 @@
 # Priscoma Wiki
 
-**Pri**vate In**s**urance & **Co**ntract **Ma**nagement
+**Pr**ivate **I**nsurance, **S**ubscription & **Co**ntract **Ma**nagement
 
 **Keep track of every contract, subscription and insurance policy in your household – self-hosted, private and shareable.**
 
@@ -35,4 +35,4 @@ This wiki explains how to **use** Priscoma and helps when something goes wrong. 
 - [Operations](https://github.com/BrainX9/priscoma/blob/main/docs/operations.md)
 - [Development](https://github.com/BrainX9/priscoma/blob/main/docs/development.md)
 
-The wiki describes version **0.14.0**. Screenshots show invented demo data and may come from an older version.
+The wiki describes version **0.14.1**. Screenshots show invented demo data and may come from an older version.
