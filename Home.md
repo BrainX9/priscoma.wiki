@@ -1,10 +1,14 @@
-# Contracts Manager Wiki
+# Priscoma Wiki
+
+**Pri**vate In**s**urance & **Co**ntract **Ma**nagement
 
 **Keep track of every contract, subscription and insurance policy in your household – self-hosted, private and shareable.**
 
-![Overview with monthly and yearly totals](https://raw.githubusercontent.com/BrainX9/contracts-manager/main/docs/screenshots/dashboard.png)
+![Overview with monthly and yearly totals](https://raw.githubusercontent.com/BrainX9/priscoma/main/docs/screenshots/dashboard.png)
 
-This wiki explains how to **use** Contracts Manager and helps when something goes wrong. Installation, configuration and operations are documented in the repository, and the wiki links there instead of repeating it.
+*Formerly “Contracts Manager” – renamed in version 0.14.0. Existing installations keep working; see [moving to the new name](https://github.com/BrainX9/priscoma/blob/main/docs/operations.md#moving-to-the-new-name-0140).*
+
+This wiki explains how to **use** Priscoma and helps when something goes wrong. Installation, configuration and operations are documented in the repository, and the wiki links there instead of repeating it.
 
 ## Start here
 
@@ -25,10 +29,10 @@ This wiki explains how to **use** Contracts Manager and helps when something goe
 
 ## Reference documentation (repository)
 
-- [Installation on a Synology NAS](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology.md) · [Schritt-für-Schritt-Anleitung (Deutsch)](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology-de.md)
-- [Configuration](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md)
-- [Environment variables](https://github.com/BrainX9/contracts-manager/blob/main/docs/variables.md)
-- [Operations](https://github.com/BrainX9/contracts-manager/blob/main/docs/operations.md)
-- [Development](https://github.com/BrainX9/contracts-manager/blob/main/docs/development.md)
+- [Installation on a Synology NAS](https://github.com/BrainX9/priscoma/blob/main/docs/installation-synology.md) · [Schritt-für-Schritt-Anleitung (Deutsch)](https://github.com/BrainX9/priscoma/blob/main/docs/installation-synology-de.md)
+- [Configuration](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md)
+- [Environment variables](https://github.com/BrainX9/priscoma/blob/main/docs/variables.md)
+- [Operations](https://github.com/BrainX9/priscoma/blob/main/docs/operations.md)
+- [Development](https://github.com/BrainX9/priscoma/blob/main/docs/development.md)
 
-The wiki describes version **0.13.0**. Screenshots show invented demo data and may come from an older version.
+The wiki describes version **0.14.0**. Screenshots show invented demo data and may come from an older version.

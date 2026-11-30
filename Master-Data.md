@@ -9,7 +9,7 @@ Master data are the values contracts refer to. You find them in the sidebar unde
 | Consumers | a person, a car, the household | optional number, e.g. a licence plate |
 | Payment methods | PayPal, direct debit | optional icon; four defaults are created on installation |
 
-![Contract partners with logos](https://raw.githubusercontent.com/BrainX9/contracts-manager/main/docs/screenshots/providers.png)
+![Contract partners with logos](https://raw.githubusercontent.com/BrainX9/priscoma/main/docs/screenshots/providers.png)
 
 Each entry has an **owner** and can be shared like a contract ([Sharing and roles](Sharing-and-Roles)). The name must be unique per owner. An entry can only be deleted while no contract uses it.
 
@@ -17,7 +17,7 @@ Each entry has an **owner** and can be shared like a contract ([Sharing and role
 
 ## Merging duplicates
 
-Over time, the same company often ends up twice – for example *DEVK Versicherungen* and *DEVK Allgemeine Versicherungs-AG*, or one entry per branch. Contracts Manager has no merge button. To merge:
+Over time, the same company often ends up twice – for example *DEVK Versicherungen* and *DEVK Allgemeine Versicherungs-AG*, or one entry per branch. Priscoma has no merge button. To merge:
 
 1. Decide which entry to keep.
 2. Open the duplicate: its page lists the contracts that use it.

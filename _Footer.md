@@ -1,1 +1,1 @@
-[Repository](https://github.com/BrainX9/contracts-manager) · [Releases](https://github.com/BrainX9/contracts-manager/releases) · [Docker Hub](https://hub.docker.com/r/brainx9/contracts-manager) · [Issues](https://github.com/BrainX9/contracts-manager/issues) · MIT License
+[Repository](https://github.com/BrainX9/priscoma) · [Releases](https://github.com/BrainX9/priscoma/releases) · [Docker Hub](https://hub.docker.com/r/brainx9/priscoma) · [Issues](https://github.com/BrainX9/priscoma/issues) · MIT License

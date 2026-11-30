@@ -24,7 +24,7 @@ Every proposal shows all values with **Approve** and **Reject**. Nothing is save
 
 Scans and photos are read with local text recognition (Tesseract), or better with an optional **document AI** (a vision or OCR model).
 
-Reference: [AI assistant](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#ai-assistant) · [Ollama](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#ollama-local-models) · [Scans and photos](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#scans-and-photos-document-ai)
+Reference: [AI assistant](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#ai-assistant) · [Ollama](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#ollama-local-models) · [Scans and photos](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#scans-and-photos-document-ai)
 
 ## Good to know
 

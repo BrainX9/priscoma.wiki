@@ -1,6 +1,6 @@
 # Sharing and roles
 
-Contracts Manager is made for households: everyone has their own contracts and shares what others should see.
+Priscoma is made for households: everyone has their own contracts and shares what others should see.
 
 ## Roles per object
 
@@ -16,7 +16,7 @@ Cost entries, documents and reminders follow their contract. Superusers may do e
 
 To share, open the object and choose **Sharing**: one role per user or group (no access, reader or editor). When you hand over ownership, you automatically stay an editor.
 
-**Several entries at once** (since 0.13.0): in the list of contracts, contract partners, categories, consumers or payment methods, tick the entries and click **Share selection**. Per user and group choose *Unchanged* (default), no access, reader or editor – only what you change is applied. You can also hand all of them over to a new owner. Entries you may not share are skipped. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#users-and-sharing)
+**Several entries at once** (since 0.13.0): in the list of contracts, contract partners, categories, consumers or payment methods, tick the entries and click **Share selection**. Per user and group choose *Unchanged* (default), no access, reader or editor – only what you change is applied. You can also hand all of them over to a new owner. Entries you may not share are skipped. [Details](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#users-and-sharing)
 
 ## Default groups
 
@@ -36,8 +36,8 @@ To share, open the object and choose **Sharing**: one role per user or group (no
 
 ## Users
 
-![Administration of users and groups](https://raw.githubusercontent.com/BrainX9/contracts-manager/main/docs/screenshots/admin-groups.png)
+![Administration of users and groups](https://raw.githubusercontent.com/BrainX9/priscoma/main/docs/screenshots/admin-groups.png)
 
 Under **Administration › Users** administrators create users with an **email invitation** (the link to choose a password is valid for 7 days), deactivate or delete them. A user who still owns objects can only be deleted after a superuser has transferred them (**Users › Transfer**).
 
-Reference: [Users and sharing](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#users-and-sharing) · [Administration in the web interface](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#administration-in-the-web-interface)
+Reference: [Users and sharing](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#users-and-sharing) · [Administration in the web interface](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#administration-in-the-web-interface)

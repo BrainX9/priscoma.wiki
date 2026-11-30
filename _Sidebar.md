@@ -14,7 +14,7 @@
 - [Backup and updates](Backup-and-Updates)
 
 **Reference**
-- [Installation](https://github.com/BrainX9/contracts-manager/blob/main/docs/installation-synology.md)
-- [Configuration](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md)
-- [Variables](https://github.com/BrainX9/contracts-manager/blob/main/docs/variables.md)
-- [Operations](https://github.com/BrainX9/contracts-manager/blob/main/docs/operations.md)
+- [Installation](https://github.com/BrainX9/priscoma/blob/main/docs/installation-synology.md)
+- [Configuration](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md)
+- [Variables](https://github.com/BrainX9/priscoma/blob/main/docs/variables.md)
+- [Operations](https://github.com/BrainX9/priscoma/blob/main/docs/operations.md)

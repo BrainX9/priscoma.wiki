@@ -1,10 +1,10 @@
 # Reminders and email
 
-![Email reminder before a notice period ends](https://raw.githubusercontent.com/BrainX9/contracts-manager/main/docs/screenshots/reminder.png)
+![Email reminder before a notice period ends](https://raw.githubusercontent.com/BrainX9/priscoma/main/docs/screenshots/reminder.png)
 
 ## Before you start
 
-Reminders are sent by email, so a superuser must set up **Administration › Email settings** first (SMTP server, sender, and the **address of the app** for links). **Test** sends an email to your own address before saving. Every user needs an email address under **Settings**. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#smtp-in-the-app)
+Reminders are sent by email, so a superuser must set up **Administration › Email settings** first (SMTP server, sender, and the **address of the app** for links). **Test** sends an email to your own address before saving. Every user needs an email address under **Settings**. [Details](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#smtp-in-the-app)
 
 ## Set up a reminder
 
@@ -35,6 +35,6 @@ Since 0.11.0, members of the group **Systemmail** receive system emails:
 - **What's new** – after each update, the same summary as the *What's new* window. Versions with only bug fixes send nothing.
 - **New version available** – superusers in the group only, once per version, after the daily update check.
 
-Administrators decide who is in the group (Administration › Groups); users cannot join or leave it themselves. On the update to 0.11.0 all superusers and administrators were added; in a new installation, the first administrator. [Details](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#system-emails)
+Administrators decide who is in the group (Administration › Groups); users cannot join or leave it themselves. On the update to 0.11.0 all superusers and administrators were added; in a new installation, the first administrator. [Details](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#system-emails)
 
-Reference: [Reminders](https://github.com/BrainX9/contracts-manager/blob/main/docs/configuration.md#reminders)
+Reference: [Reminders](https://github.com/BrainX9/priscoma/blob/main/docs/configuration.md#reminders)
